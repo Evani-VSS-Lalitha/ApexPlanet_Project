@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Learn With Me</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #fff);
+      color: #333;
+    }
+
+    header {
+      background-color: #00796b;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 0 0 20px 20px;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 10px;
+      display: block;
+      margin: 20px auto;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    a {
+      color: #00796b;
+      text-decoration: none;
+    }
+
+    .btn {
+      display: block;
+      margin: 20px auto;
+      background-color: #00796b;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #004d40;
+      color: white;
+      border-radius: 20px 20px 0 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Learn With Me</h1>
+    <p>Your journey into Web Development starts here 🚀</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>About This Site</h2>
+      <p>This is a simple beginner-friendly website created using HTML, CSS, and JavaScript. You'll learn how to build this in just 9 days!</p>
+    </div>
+
+    <div class="card">
+      <h2>My Favorite Tools</h2>
+      <ul>
+        <li>HTML for Structure</li>
+        <li>CSS for Styling</li>
+        <li>JavaScript for Interactivity</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>External Link</h2>
+      <p>Want to learn more? Visit <a href="https://developer.mozilla.org/en-US/" target="_blank">MDN Web Docs</a></p>
+    </div>
+
+    <img src="image.png" alt="Learning Banner" />
+
+    <button class="btn" onclick="greet()">Click Me!</button>
+
+  </div>
+
+  <footer>
+    <p>Made with ❤️ by a Future Web Developer</p>
+  </footer>
+
+  <script>
+    function greet() {
+      alert("Thanks for visiting! You’re doing great. 🚀");
+    }
+  </script>
+
+</body>
+</html>
